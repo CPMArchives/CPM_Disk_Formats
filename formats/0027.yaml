@@ -1,7 +1,41 @@
 id: 27
 name: "kpii"
 status: "provisional"
-logical_layout: {"tracks":40,"skew":{"value":0,"type":"cpmtools"},"bytes_per_sector":512,"sectors_per_track":10}
-filesystem: {"block_size":1024,"directory_entries":64,"os":"2.2"}
-system: {"reserved_tracks":1}
-provenance: {"sources":[{"name":"cpmtools diskdefs","version":"2.21","revision":"e534e20c15973a9559e981efb498a102020e5db7","entry":"kpii","reference":"sources/cpmtools-diskdefs-e534e20.txt"}],"notes":""}
+identification:
+  manufacturer: "Kaypro"
+  systems: ["Kaypro II"]
+media:
+  diameter_inches: 5.25
+  sides: 1
+  cylinders: 40
+  density: "double"
+recording:
+  sectors_per_track: 10
+  bytes_per_sector: 512
+  sector_id_base: 0
+  sector_ids: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  notes: "The single-sided sector-ID range is the side-0 range used by the Kaypro DS/DD profile. The exact single-sided physical interleave is not established by the cited profile."
+logical_layout:
+  tracks: 40
+  skew: {value: 0, type: "cpmtools", notes: "Filesystem/logical skew setting; this does not specify physical sector interleave."}
+  bytes_per_sector: 512
+  sectors_per_track: 10
+filesystem:
+  block_size: 1024
+  directory_entries: 64
+  os: "2.2"
+system:
+  reserved_tracks: 1
+provenance:
+  sources:
+    - name: "cpmtools diskdefs"
+      version: "2.21"
+      revision: "e534e20c15973a9559e981efb498a102020e5db7"
+      entry: "kpii"
+      reference: "sources/cpmtools-diskdefs-e534e20.txt"
+      notes: "Provides the CP/M filesystem parameters and logical track count; it does not establish physical interleave."
+    - name: "FlashFloppy IMG.CFG"
+      entry: "Kaypro DS/DD 40-track example, applied only for the side-0 ID convention"
+      url: "https://github.com/keirf/FlashFloppy/wiki/IMG.CFG"
+      notes: "The double-sided profile specifies 40 cylinders, 2 heads, 10 sectors of 512 bytes, and interleave 3. This record's single-sided geometry is also supported by the cpmtools kpii definition; no single-sided interleave is inferred as an established fact."
+  notes: "The sector numbering and interleave evidence are separate. Emulator image byte ordering or cpmtools skew does not demonstrate physical rotation or head-switch interleave."
