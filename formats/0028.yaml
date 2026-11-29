@@ -1,7 +1,56 @@
 id: 28
 name: "kpiv"
 status: "provisional"
-logical_layout: {"tracks":80,"skew":{"value":0,"type":"cpmtools"},"bytes_per_sector":512,"sectors_per_track":10}
-filesystem: {"block_size":2048,"directory_entries":64,"os":"2.2"}
-system: {"reserved_tracks":1}
-provenance: {"sources":[{"name":"cpmtools diskdefs","version":"2.21","revision":"e534e20c15973a9559e981efb498a102020e5db7","entry":"kpiv","reference":"sources/cpmtools-diskdefs-e534e20.txt"}],"notes":""}
+identification:
+  manufacturer: "Kaypro"
+  systems: ["Kaypro IV"]
+media:
+  diameter_inches: 5.25
+  sides: 2
+  cylinders: 40
+  density: "double"
+recording:
+  sectors_per_track: 10
+  bytes_per_sector: 512
+  sector_id_base: 0
+  interleave:
+    factor: 3
+    notes: "FlashFloppy's Kaypro DS/DD sample specifies factor 3; it does not provide a sector-order array here."
+  track_overrides:
+    - cylinders: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+      heads: [0]
+      sectors_per_track: 10
+      bytes_per_sector: 512
+      sector_ids: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+      notes: "Side 0 uses sector IDs 0-9 in the cited Kaypro DS/DD profile."
+    - cylinders: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+      heads: [1]
+      sectors_per_track: 10
+      bytes_per_sector: 512
+      sector_ids: [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+      notes: "Side 1 uses sector IDs 10-19 in the cited Kaypro DS/DD profile."
+  notes: "The source defines a physical interleave factor but does not state an exact sector-order array. The cpmtools skew value below is a separate logical filesystem parameter."
+logical_layout:
+  tracks: 80
+  skew: {value: 0, type: "cpmtools", notes: "Filesystem/logical skew setting; this does not specify physical sector interleave."}
+  bytes_per_sector: 512
+  sectors_per_track: 10
+filesystem:
+  block_size: 2048
+  directory_entries: 64
+  os: "2.2"
+system:
+  reserved_tracks: 1
+provenance:
+  sources:
+    - name: "cpmtools diskdefs"
+      version: "2.21"
+      revision: "e534e20c15973a9559e981efb498a102020e5db7"
+      entry: "kpiv"
+      reference: "sources/cpmtools-diskdefs-e534e20.txt"
+      notes: "Provides the CP/M filesystem parameters and logical track count; its skew 0 is not physical interleave."
+    - name: "FlashFloppy IMG.CFG"
+      entry: "Kaypro DS/DD 40-track example"
+      url: "https://github.com/keirf/FlashFloppy/wiki/IMG.CFG"
+      notes: "Specifies 40 cylinders, 2 heads, 10 sectors of 512 bytes, interleave 3, and IDs 0-9 on side 0 and 10-19 on side 1. This is a drive-emulator profile used as documentation evidence, not a direct measurement of a Kaypro controller."
+  notes: "Raw sector-image byte order and emulator-specific container metadata do not by themselves establish rotational interleave. VirtualKaypro can help inspect sector IDs and image mapping but is not evidence of the physical interleave."
