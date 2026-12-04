@@ -1,0 +1,750 @@
+{
+  "tool": "cpmtools 2.24, POSIX device backend, no LibDsk (caller-supplied executable)",
+  "test": "cpmls opens sparse zero-filled synthetic image sized from logical geometry",
+  "historical_images_tested": false,
+  "data_roundtrip_tested": false,
+  "passed": 147,
+  "total": 148,
+  "results": [
+    {
+      "name": "ibm-3740",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "4mb-hd",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "sdcard",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "pcw",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "pc1.2m",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "cpm86-144feat",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "cpm86-720",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "cf2dd",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "alpha",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "apple-do",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "apple-po",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "myz80",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "cpcsys",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "cpcdata",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "nigdos",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "epsqx10",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "ibm-8ss",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "ibm-8ds",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "electroglas",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "ibmpc-514ss",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "ibmpc-514ds",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "p112",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "p112-old",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "gide-cfa",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "gide-cfb",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "attwp",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "kpii",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "kpiv",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "interak",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "fdd3000",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "fdd3000_2",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "1715",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "17153",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "scp624",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "scp640",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "scp780",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "scp800",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "z9001",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "v1050",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "microbee40",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "dreamdisk40",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "dreamdisk80",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "rc75x",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "icl-comet-525ss",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "z80pack-hd",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "z80pack-hdb",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "bw12",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "bw14",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "nsfd",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "nshd4",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "nshd8",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "mdsad175",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "mdsad350",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "osborne1",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "osborne4",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "lobo2",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "lobo3",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "dec_pro",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "tdos-ds",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "pmc101",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "td143ssdd8",
+      "returncode": 1,
+      "stderr": "cpmls: extent size less than 16384"
+    },
+    {
+      "name": "heassdd8",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "zen7",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "zen8",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "zen9",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "zena",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "mordsdd",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "morsddd",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "osb1sssd",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "altdsdd",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "trsomsssd",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "trsg",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "trsh",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "trsi",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "trsj",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "trsk",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "trsl",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "trsm",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "trsn",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "trso",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "trsp",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "trsq",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "trsr",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "trss",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "trst",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "trsu",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "trsv",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "trsw",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "trse",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "trsf",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "trs5",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "memotech-type03",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "memotech-type07",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "memotech-type43",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "memotech-type47",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "memotech-type4B",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "memotech-type4F",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "memotech-type18",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "memotech-type19",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "memotech-type1A",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "memotech-type1B",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "memotech-type1C",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "memotech-type1D",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "memotech-type1E",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "memotech-type1F",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "memotech-type50",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "memotech-type51",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "memotech-type51-italy",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "memotech-type51-s2r64",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "memotech-type51-s2r",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "memotech-type52",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "rm-sd",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "rm-dd",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "rm-qd",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "amp1",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "amp2",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "amp3",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "amp4",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "amp5",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "amp6",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "ampro800",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "ampro400d",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "ampdsdd80",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "8megAltairSIMH",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "simh",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "all1",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "com8",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "svi707",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "mds-dd",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "mds-sd",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "nc200cf",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "nc200cpm",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "zcna_boot",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "zcna_nonboot",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "zcnb",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "zcnc",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "zcnd",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "HP25",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "yaze512",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "min-ez-8mb",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "JC",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "em68k",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "korvet",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "korvet3",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "korvet1",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "vector",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "nkcmini",
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "name": "vt180",
+      "returncode": 0,
+      "stderr": ""
+    }
+  ]
+}

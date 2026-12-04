@@ -19,3 +19,5 @@ jobs:
         run: python scripts/validate.py
       - name: Run negative validation tests
         run: python scripts/test_validation.py
+      - name: Check source hashes and consumer catalogue
+        run: python scripts/check_catalogues.py

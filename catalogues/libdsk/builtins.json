@@ -1,0 +1,690 @@
+{
+  "source": "sources/libdsk/1.5.22/dsksgeom.c:stdg[]",
+  "licence": "LGPL-2.0-or-later",
+  "rows": [
+    {
+      "source_row": 1,
+      "name": "pcw180",
+      "description": "PCW / IBM 180k",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 40,
+        "heads": 1,
+        "sectors": 9,
+        "secbase": 1,
+        "secsize": 512,
+        "datarate": "RATE_SD",
+        "rwgap": 42,
+        "fmtgap": 82,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 2,
+      "name": "cpcsys",
+      "description": "CPC System",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 40,
+        "heads": 1,
+        "sectors": 9,
+        "secbase": 65,
+        "secsize": 512,
+        "datarate": "RATE_SD",
+        "rwgap": 42,
+        "fmtgap": 82,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 3,
+      "name": "cpcdata",
+      "description": "CPC Data",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 40,
+        "heads": 1,
+        "sectors": 9,
+        "secbase": 193,
+        "secsize": 512,
+        "datarate": "RATE_SD",
+        "rwgap": 42,
+        "fmtgap": 82,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 4,
+      "name": "pcw720",
+      "description": "PCW / IBM 720k",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 80,
+        "heads": 2,
+        "sectors": 9,
+        "secbase": 1,
+        "secsize": 512,
+        "datarate": "RATE_SD",
+        "rwgap": 42,
+        "fmtgap": 82,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 5,
+      "name": "pcw1440",
+      "description": "PcW16 / IBM 1440k ",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 80,
+        "heads": 2,
+        "sectors": 18,
+        "secbase": 1,
+        "secsize": 512,
+        "datarate": "RATE_HD",
+        "rwgap": 27,
+        "fmtgap": 84,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 6,
+      "name": "ibm160",
+      "description": "IBM 160k (CP/M-86 / DOSPLUS)",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 40,
+        "heads": 1,
+        "sectors": 8,
+        "secbase": 1,
+        "secsize": 512,
+        "datarate": "RATE_SD",
+        "rwgap": 42,
+        "fmtgap": 80,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 7,
+      "name": "ibm320",
+      "description": "IBM 320k (CP/M-86 / DOSPLUS)",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 40,
+        "heads": 2,
+        "sectors": 8,
+        "secbase": 1,
+        "secsize": 512,
+        "datarate": "RATE_SD",
+        "rwgap": 42,
+        "fmtgap": 80,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 8,
+      "name": "ibm360",
+      "description": "IBM 360k (CP/M-86 / DOSPLUS)",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 40,
+        "heads": 2,
+        "sectors": 9,
+        "secbase": 1,
+        "secsize": 512,
+        "datarate": "RATE_SD",
+        "rwgap": 42,
+        "fmtgap": 82,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 9,
+      "name": "ibm720",
+      "description": "IBM 720k (144FEAT)",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_OUTBACK",
+        "cylinders": 80,
+        "heads": 2,
+        "sectors": 9,
+        "secbase": 1,
+        "secsize": 512,
+        "datarate": "RATE_SD",
+        "rwgap": 42,
+        "fmtgap": 82,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 10,
+      "name": "ibm1200",
+      "description": "IBM 1.2M (144FEAT)",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_OUTBACK",
+        "cylinders": 80,
+        "heads": 2,
+        "sectors": 15,
+        "secbase": 1,
+        "secsize": 512,
+        "datarate": "RATE_HD",
+        "rwgap": 27,
+        "fmtgap": 84,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 11,
+      "name": "ibm1440",
+      "description": "IBM 1.4M (144FEAT)",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_OUTBACK",
+        "cylinders": 80,
+        "heads": 2,
+        "sectors": 18,
+        "secbase": 1,
+        "secsize": 512,
+        "datarate": "RATE_HD",
+        "rwgap": 27,
+        "fmtgap": 84,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 12,
+      "name": "acorn160",
+      "description": "Acorn 160k",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_OUTOUT",
+        "cylinders": 40,
+        "heads": 1,
+        "sectors": 16,
+        "secbase": 0,
+        "secsize": 256,
+        "datarate": "RATE_SD",
+        "rwgap": 18,
+        "fmtgap": 96,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 13,
+      "name": "acorn320",
+      "description": "Acorn 320k",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_OUTOUT",
+        "cylinders": 80,
+        "heads": 1,
+        "sectors": 16,
+        "secbase": 0,
+        "secsize": 256,
+        "datarate": "RATE_SD",
+        "rwgap": 18,
+        "fmtgap": 96,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 14,
+      "name": "acorn640",
+      "description": "Acorn 640k",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_OUTOUT",
+        "cylinders": 80,
+        "heads": 2,
+        "sectors": 16,
+        "secbase": 0,
+        "secsize": 256,
+        "datarate": "RATE_SD",
+        "rwgap": 18,
+        "fmtgap": 96,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 15,
+      "name": "acorn800",
+      "description": "Acorn 800k",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 80,
+        "heads": 2,
+        "sectors": 5,
+        "secbase": 0,
+        "secsize": 1024,
+        "datarate": "RATE_SD",
+        "rwgap": 4,
+        "fmtgap": 5,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 16,
+      "name": "acorn1600",
+      "description": "Acorn 1600k",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 80,
+        "heads": 2,
+        "sectors": 10,
+        "secbase": 0,
+        "secsize": 1024,
+        "datarate": "RATE_HD",
+        "rwgap": 4,
+        "fmtgap": 5,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 17,
+      "name": "pcw800",
+      "description": "PCW 800k",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 80,
+        "heads": 2,
+        "sectors": 10,
+        "secbase": 1,
+        "secsize": 512,
+        "datarate": "RATE_SD",
+        "rwgap": 12,
+        "fmtgap": 23,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 18,
+      "name": "pcw200",
+      "description": "PCW 200k",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 40,
+        "heads": 1,
+        "sectors": 10,
+        "secbase": 1,
+        "secsize": 512,
+        "datarate": "RATE_SD",
+        "rwgap": 12,
+        "fmtgap": 23,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 19,
+      "name": "bbc100",
+      "description": "BBC 100k",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 40,
+        "heads": 1,
+        "sectors": 10,
+        "secbase": 0,
+        "secsize": 256,
+        "datarate": "RATE_SD",
+        "rwgap": 42,
+        "fmtgap": 80,
+        "recmode": "1",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 20,
+      "name": "bbc200",
+      "description": "BBC 200k",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 80,
+        "heads": 1,
+        "sectors": 10,
+        "secbase": 0,
+        "secsize": 256,
+        "datarate": "RATE_SD",
+        "rwgap": 42,
+        "fmtgap": 80,
+        "recmode": "1",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 21,
+      "name": "mbee400",
+      "description": "Microbee 400k",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 40,
+        "heads": 1,
+        "sectors": 10,
+        "secbase": 0,
+        "secsize": 512,
+        "datarate": "RATE_SD",
+        "rwgap": 12,
+        "fmtgap": 23,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 22,
+      "name": "mgt800",
+      "description": "MGT 800k",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_OUTOUT",
+        "cylinders": 80,
+        "heads": 2,
+        "sectors": 10,
+        "secbase": 1,
+        "secsize": 512,
+        "datarate": "RATE_SD",
+        "rwgap": 12,
+        "fmtgap": 23,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 23,
+      "name": "trdos640",
+      "description": "TR-DOS 640k",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 80,
+        "heads": 2,
+        "sectors": 16,
+        "secbase": 1,
+        "secsize": 256,
+        "datarate": "RATE_SD",
+        "rwgap": 18,
+        "fmtgap": 96,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 24,
+      "name": "ampro200",
+      "description": "Ampro 40 track single-sided",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 40,
+        "heads": 1,
+        "sectors": 10,
+        "secbase": 1,
+        "secsize": 512,
+        "datarate": "RATE_SD",
+        "rwgap": 12,
+        "fmtgap": 23,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 25,
+      "name": "ampro400d",
+      "description": "Ampro 40 track double-sided",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 40,
+        "heads": 2,
+        "sectors": 10,
+        "secbase": 17,
+        "secsize": 512,
+        "datarate": "RATE_SD",
+        "rwgap": 12,
+        "fmtgap": 23,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 26,
+      "name": "ampro400s",
+      "description": "Ampro 80 track single-sided",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 80,
+        "heads": 1,
+        "sectors": 5,
+        "secbase": 1,
+        "secsize": 1024,
+        "datarate": "RATE_SD",
+        "rwgap": 4,
+        "fmtgap": 5,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 27,
+      "name": "ampro800",
+      "description": "Ampro 80 track double-sided",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 80,
+        "heads": 2,
+        "sectors": 5,
+        "secbase": 17,
+        "secsize": 1024,
+        "datarate": "RATE_SD",
+        "rwgap": 4,
+        "fmtgap": 5,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 28,
+      "name": "pcw1200",
+      "description": "PcW16 / IBM 1200k ",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 80,
+        "heads": 2,
+        "sectors": 15,
+        "secbase": 1,
+        "secsize": 512,
+        "datarate": "RATE_HD",
+        "rwgap": 27,
+        "fmtgap": 84,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 29,
+      "name": "mac400",
+      "description": "Macintosh GCR 400k",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 80,
+        "heads": 1,
+        "sectors": 12,
+        "secbase": 1,
+        "secsize": 512,
+        "datarate": "RATE_SD",
+        "rwgap": 12,
+        "fmtgap": 23,
+        "recmode": "RECMODE_GCR_MAC",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 30,
+      "name": "mac800",
+      "description": "Macintosh GCR 800k",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 80,
+        "heads": 2,
+        "sectors": 12,
+        "secbase": 1,
+        "secsize": 512,
+        "datarate": "RATE_SD",
+        "rwgap": 12,
+        "fmtgap": 23,
+        "recmode": "RECMODE_GCR_MAC",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 31,
+      "name": "c64_35",
+      "description": "Commodore 64 GCR 170k",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 35,
+        "heads": 1,
+        "sectors": 21,
+        "secbase": 0,
+        "secsize": 256,
+        "datarate": "RATE_SD",
+        "rwgap": 18,
+        "fmtgap": 82,
+        "recmode": "RECMODE_GCR_C64",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 32,
+      "name": "c64_40",
+      "description": "Commodore 64 GCR 192k",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 40,
+        "heads": 1,
+        "sectors": 21,
+        "secbase": 0,
+        "secsize": 256,
+        "datarate": "RATE_SD",
+        "rwgap": 18,
+        "fmtgap": 82,
+        "recmode": "RECMODE_GCR_C64",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 33,
+      "name": "c64cpm",
+      "description": "Commodore 64 CP/M 132k",
+      "duplicate_name": true,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 34,
+        "heads": 1,
+        "sectors": 17,
+        "secbase": 0,
+        "secsize": 256,
+        "datarate": "RATE_SD",
+        "rwgap": 18,
+        "fmtgap": 82,
+        "recmode": "RECMODE_GCR_C64",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 34,
+      "name": "myz80",
+      "description": "MYZ80 8Mb",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 64,
+        "heads": 1,
+        "sectors": 128,
+        "secbase": 0,
+        "secsize": 1024,
+        "datarate": "RATE_ED",
+        "rwgap": 42,
+        "fmtgap": 82,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 35,
+      "name": "c64cpm",
+      "description": "Commodore 64 CP/M",
+      "duplicate_name": true,
+      "geometry": {
+        "sidedness": "SIDES_ALT",
+        "cylinders": 35,
+        "heads": 1,
+        "sectors": 17,
+        "secbase": 0,
+        "secsize": 256,
+        "datarate": "RATE_SD",
+        "rwgap": 42,
+        "fmtgap": 82,
+        "recmode": "RECMODE_GCR_C64",
+        "nomulti": 0
+      }
+    },
+    {
+      "source_row": 36,
+      "name": "pcpm320",
+      "description": "IBM 320k (CP/M-86 / DOSPLUS)",
+      "duplicate_name": false,
+      "geometry": {
+        "sidedness": "SIDES_OUTBACK",
+        "cylinders": 40,
+        "heads": 2,
+        "sectors": 8,
+        "secbase": 1,
+        "secsize": 512,
+        "datarate": "RATE_SD",
+        "rwgap": 42,
+        "fmtgap": 80,
+        "recmode": "RECMODE_MFM",
+        "nomulti": 0
+      }
+    }
+  ]
+}
