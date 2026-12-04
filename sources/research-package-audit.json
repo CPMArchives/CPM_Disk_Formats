@@ -1,0 +1,163 @@
+{
+  "inventory": [
+    {
+      "name": "ChangeLog",
+      "bytes": 23871,
+      "sha256": "484f48ae33b728a4160ded772a3dca0c996f2bf75446fb8e2fb81d0fd972d6f3"
+    },
+    {
+      "name": "DISKS.FDF",
+      "bytes": 51948,
+      "sha256": "adc8fe74ec0435482b574648ec476b366a1f2b826fca28a2a3f439c6d8c9573e"
+    },
+    {
+      "name": "cpmdisks.def",
+      "bytes": 85231,
+      "sha256": "02b59bd5eb763b3ca6c0ff45338fce3434f043000f1ca5b7973132790df2513e"
+    },
+    {
+      "name": "diskdefs-2.24",
+      "bytes": 42744,
+      "sha256": "7e56c1dc8ab21200258ec86603a5f0322d2862e90800f22dd7e9c3102e11a2d5"
+    },
+    {
+      "name": "diskdefs-consolidated",
+      "bytes": 271919,
+      "sha256": "91b12159fccfe029616332928f6d6a8b8f382d4551fbef51ef38b6985478c575"
+    },
+    {
+      "name": "diskdefs-consolidated-formatted",
+      "bytes": 292135,
+      "sha256": "6e1697d6c178448f903031e97d0a3a808d5a401e0739dfff4751d45e0e6cccee"
+    },
+    {
+      "name": "diskdefs-merge-report.txt",
+      "bytes": 3155,
+      "sha256": "9e39b379a3fb94d83db1a29e90c07d22e079f5f417ac15151999c8811de1dbfd"
+    },
+    {
+      "name": "diskdefs-research",
+      "bytes": 215189,
+      "sha256": "defd2201142ab503407e39efff955b5d368c3924e5be387fcecc205d76702b20"
+    },
+    {
+      "name": "diskdefs.22disk",
+      "bytes": 414584,
+      "sha256": "566b88f6d23364f431cf5ca4100b6a7f86096bd26616ceabbb66b6c72df86f18"
+    },
+    {
+      "name": "diskdefs.5",
+      "bytes": 1959,
+      "sha256": "6c220594d0839be874b23c01a73fb60983d3df92a72749ca6ccdd57e579c8285"
+    },
+    {
+      "name": "diskdefs.5.in",
+      "bytes": 1957,
+      "sha256": "ac2a6dbf5d6de89031c725c738dad2735335203024a65f570fb70753365e1d51"
+    },
+    {
+      "name": "diskdefs.cpmtools",
+      "bytes": 40992,
+      "sha256": "22ec7d5f5c167dc5826de3c76a8945573690457fe9ce90ba0c46f9155e6a8471"
+    },
+    {
+      "name": "dsksgeom.c",
+      "bytes": 22282,
+      "sha256": "65cc90dc11c2d808a4ae0825e2bf9ec0073ab018cbe6a75599afd08cb5b0afdc"
+    },
+    {
+      "name": "libdsk.h",
+      "bytes": 26496,
+      "sha256": "7f445f6adf2241c0d3797c996d1ea9d1c9f706dd109657c3304448b6f86551d8"
+    },
+    {
+      "name": "libdsk.txt",
+      "bytes": 122349,
+      "sha256": "7e08d0a4a6771c8f947e9c0d2a916e09a0cd46c061ac034c39ad8d05931cf450"
+    },
+    {
+      "name": "libdskrc.5",
+      "bytes": 4318,
+      "sha256": "b845ef58c5a08f34d4006e799898ea2a3874f1585e4ddaf8d2a89d46c06519c1"
+    },
+    {
+      "name": "libdskrc.sample",
+      "bytes": 4486,
+      "sha256": "544d0004d6b7800a50515c7fcb400e31c62f95c4d108881ecc9fdd7ada6d8165"
+    },
+    {
+      "name": "maslin-index.html",
+      "bytes": 538276,
+      "sha256": "611d7dd2f0caa4eae488416cb6e4e3dbe14f4c6046e130fa16dcdf6adee99947"
+    },
+    {
+      "name": "sysdiskd-1995",
+      "bytes": 33154,
+      "sha256": "d41614b4a63fe4c5657a5c860c78e6dd2be93f0e141fef2581e1eec604c7c485"
+    },
+    {
+      "name": "sysdiskd-1997",
+      "bytes": 38875,
+      "sha256": "01b74337e79ecfec34edf81241d01b173be8e6096436af0586fecf574042fa89"
+    }
+  ],
+  "counts": {
+    "diskdefs-2.24": {
+      "active_headers": 147,
+      "unterminated": [
+        "trsi"
+      ],
+      "commented_headers": 1
+    },
+    "diskdefs.cpmtools": {
+      "active_headers": 131,
+      "unterminated": [
+        "trsi"
+      ],
+      "commented_headers": 1
+    },
+    "diskdefs.22disk": {
+      "active_headers": 254,
+      "unterminated": [],
+      "commented_headers": 229
+    },
+    "diskdefs-consolidated": {
+      "active_headers": 341,
+      "unterminated": [],
+      "commented_headers": 7
+    },
+    "diskdefs-consolidated-formatted": {
+      "active_headers": 341,
+      "unterminated": [],
+      "commented_headers": 6
+    },
+    "diskdefs-research": {
+      "active_headers": 0,
+      "unterminated": [],
+      "commented_headers": 229
+    }
+  },
+  "indexed_22disk": {
+    "records": 483,
+    "unique_ids": 482,
+    "duplicate_ids": {
+      "SPE2": 2
+    }
+  },
+  "libdsk": {
+    "table_rows": 36,
+    "distinct_names": 35,
+    "sample_sections": 25
+  },
+  "restored_older_identifiers": [
+    "vt180"
+  ],
+  "consolidated_changed_upstream_directives": [],
+  "consolidated_formatting_preserves_active_directives": true,
+  "converted_active_accounting": {
+    "canonical_added": 193,
+    "aliases_to_upstream": 31,
+    "aliases_to_converted": 30,
+    "complete_coverage": true
+  }
+}

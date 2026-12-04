@@ -1,0 +1,620 @@
+# LibDsk 1.5.22 built-in source-table reference; not a historical validation.
+# Copyright (C) 2001-2, 2005 John Elliott; LGPL-2.0-or-later; no warranty.
+# Modified 2026-12-04: exported to config syntax from dsksgeom.c:stdg[].
+# Licence and original notices: sources/libdsk/1.5.22/COPYING and dsksgeom.c.
+# Duplicate c64cpm variants remain disabled. Includes non-CP/M geometries.
+# Review before installation; this is not a custom historically verified catalogue.
+
+# Source row: 1
+[pcw180]
+Description=PCW / IBM 180k
+Sidedness=ALT
+cylinders=40
+heads=1
+sectors=9
+secbase=1
+secsize=512
+rwgap=42
+fmtgap=82
+DataRate=SD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 2
+[cpcsys]
+Description=CPC System
+Sidedness=ALT
+cylinders=40
+heads=1
+sectors=9
+secbase=65
+secsize=512
+rwgap=42
+fmtgap=82
+DataRate=SD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 3
+[cpcdata]
+Description=CPC Data
+Sidedness=ALT
+cylinders=40
+heads=1
+sectors=9
+secbase=193
+secsize=512
+rwgap=42
+fmtgap=82
+DataRate=SD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 4
+[pcw720]
+Description=PCW / IBM 720k
+Sidedness=ALT
+cylinders=80
+heads=2
+sectors=9
+secbase=1
+secsize=512
+rwgap=42
+fmtgap=82
+DataRate=SD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 5
+[pcw1440]
+Description=PcW16 / IBM 1440k
+Sidedness=ALT
+cylinders=80
+heads=2
+sectors=18
+secbase=1
+secsize=512
+rwgap=27
+fmtgap=84
+DataRate=HD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 6
+[ibm160]
+Description=IBM 160k (CP/M-86 / DOSPLUS)
+Sidedness=ALT
+cylinders=40
+heads=1
+sectors=8
+secbase=1
+secsize=512
+rwgap=42
+fmtgap=80
+DataRate=SD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 7
+[ibm320]
+Description=IBM 320k (CP/M-86 / DOSPLUS)
+Sidedness=ALT
+cylinders=40
+heads=2
+sectors=8
+secbase=1
+secsize=512
+rwgap=42
+fmtgap=80
+DataRate=SD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 8
+[ibm360]
+Description=IBM 360k (CP/M-86 / DOSPLUS)
+Sidedness=ALT
+cylinders=40
+heads=2
+sectors=9
+secbase=1
+secsize=512
+rwgap=42
+fmtgap=82
+DataRate=SD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 9
+[ibm720]
+Description=IBM 720k (144FEAT)
+Sidedness=OUTBACK
+cylinders=80
+heads=2
+sectors=9
+secbase=1
+secsize=512
+rwgap=42
+fmtgap=82
+DataRate=SD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 10
+[ibm1200]
+Description=IBM 1.2M (144FEAT)
+Sidedness=OUTBACK
+cylinders=80
+heads=2
+sectors=15
+secbase=1
+secsize=512
+rwgap=27
+fmtgap=84
+DataRate=HD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 11
+[ibm1440]
+Description=IBM 1.4M (144FEAT)
+Sidedness=OUTBACK
+cylinders=80
+heads=2
+sectors=18
+secbase=1
+secsize=512
+rwgap=27
+fmtgap=84
+DataRate=HD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 12
+[acorn160]
+Description=Acorn 160k
+Sidedness=OUTOUT
+cylinders=40
+heads=1
+sectors=16
+secbase=0
+secsize=256
+rwgap=18
+fmtgap=96
+DataRate=SD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 13
+[acorn320]
+Description=Acorn 320k
+Sidedness=OUTOUT
+cylinders=80
+heads=1
+sectors=16
+secbase=0
+secsize=256
+rwgap=18
+fmtgap=96
+DataRate=SD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 14
+[acorn640]
+Description=Acorn 640k
+Sidedness=OUTOUT
+cylinders=80
+heads=2
+sectors=16
+secbase=0
+secsize=256
+rwgap=18
+fmtgap=96
+DataRate=SD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 15
+[acorn800]
+Description=Acorn 800k
+Sidedness=ALT
+cylinders=80
+heads=2
+sectors=5
+secbase=0
+secsize=1024
+rwgap=4
+fmtgap=5
+DataRate=SD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 16
+[acorn1600]
+Description=Acorn 1600k
+Sidedness=ALT
+cylinders=80
+heads=2
+sectors=10
+secbase=0
+secsize=1024
+rwgap=4
+fmtgap=5
+DataRate=HD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 17
+[pcw800]
+Description=PCW 800k
+Sidedness=ALT
+cylinders=80
+heads=2
+sectors=10
+secbase=1
+secsize=512
+rwgap=12
+fmtgap=23
+DataRate=SD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 18
+[pcw200]
+Description=PCW 200k
+Sidedness=ALT
+cylinders=40
+heads=1
+sectors=10
+secbase=1
+secsize=512
+rwgap=12
+fmtgap=23
+DataRate=SD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 19
+[bbc100]
+Description=BBC 100k
+Sidedness=ALT
+cylinders=40
+heads=1
+sectors=10
+secbase=0
+secsize=256
+rwgap=42
+fmtgap=80
+DataRate=SD
+RecMode=FM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 20
+[bbc200]
+Description=BBC 200k
+Sidedness=ALT
+cylinders=80
+heads=1
+sectors=10
+secbase=0
+secsize=256
+rwgap=42
+fmtgap=80
+DataRate=SD
+RecMode=FM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 21
+[mbee400]
+Description=Microbee 400k
+Sidedness=ALT
+cylinders=40
+heads=1
+sectors=10
+secbase=0
+secsize=512
+rwgap=12
+fmtgap=23
+DataRate=SD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 22
+[mgt800]
+Description=MGT 800k
+Sidedness=OUTOUT
+cylinders=80
+heads=2
+sectors=10
+secbase=1
+secsize=512
+rwgap=12
+fmtgap=23
+DataRate=SD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 23
+[trdos640]
+Description=TR-DOS 640k
+Sidedness=ALT
+cylinders=80
+heads=2
+sectors=16
+secbase=1
+secsize=256
+rwgap=18
+fmtgap=96
+DataRate=SD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 24
+[ampro200]
+Description=Ampro 40 track single-sided
+Sidedness=ALT
+cylinders=40
+heads=1
+sectors=10
+secbase=1
+secsize=512
+rwgap=12
+fmtgap=23
+DataRate=SD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 25
+[ampro400d]
+Description=Ampro 40 track double-sided
+Sidedness=ALT
+cylinders=40
+heads=2
+sectors=10
+secbase=17
+secsize=512
+rwgap=12
+fmtgap=23
+DataRate=SD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 26
+[ampro400s]
+Description=Ampro 80 track single-sided
+Sidedness=ALT
+cylinders=80
+heads=1
+sectors=5
+secbase=1
+secsize=1024
+rwgap=4
+fmtgap=5
+DataRate=SD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 27
+[ampro800]
+Description=Ampro 80 track double-sided
+Sidedness=ALT
+cylinders=80
+heads=2
+sectors=5
+secbase=17
+secsize=1024
+rwgap=4
+fmtgap=5
+DataRate=SD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 28
+[pcw1200]
+Description=PcW16 / IBM 1200k
+Sidedness=ALT
+cylinders=80
+heads=2
+sectors=15
+secbase=1
+secsize=512
+rwgap=27
+fmtgap=84
+DataRate=HD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 29
+[mac400]
+Description=Macintosh GCR 400k
+Sidedness=ALT
+cylinders=80
+heads=1
+sectors=12
+secbase=1
+secsize=512
+rwgap=12
+fmtgap=23
+DataRate=SD
+RecMode=GCR_MAC
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 30
+[mac800]
+Description=Macintosh GCR 800k
+Sidedness=ALT
+cylinders=80
+heads=2
+sectors=12
+secbase=1
+secsize=512
+rwgap=12
+fmtgap=23
+DataRate=SD
+RecMode=GCR_MAC
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 31
+[c64_35]
+Description=Commodore 64 GCR 170k
+Sidedness=ALT
+cylinders=35
+heads=1
+sectors=21
+secbase=0
+secsize=256
+rwgap=18
+fmtgap=82
+DataRate=SD
+RecMode=GCR_C64
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# Source row: 32
+[c64_40]
+Description=Commodore 64 GCR 192k
+Sidedness=ALT
+cylinders=40
+heads=1
+sectors=21
+secbase=0
+secsize=256
+rwgap=18
+fmtgap=82
+DataRate=SD
+RecMode=GCR_C64
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# DISABLED: conflicting source name; retain this row as research.
+# # Source row: 33
+# [c64cpm]
+# Description=Commodore 64 CP/M 132k
+# Sidedness=ALT
+# cylinders=34
+# heads=1
+# sectors=17
+# secbase=0
+# secsize=256
+# rwgap=18
+# fmtgap=82
+# DataRate=SD
+# RecMode=GCR_C64
+# Multitrack=Y
+# SkipDeleted=Y
+# Complement=N
+
+# Source row: 34
+[myz80]
+Description=MYZ80 8Mb
+Sidedness=ALT
+cylinders=64
+heads=1
+sectors=128
+secbase=0
+secsize=1024
+rwgap=42
+fmtgap=82
+DataRate=ED
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N
+
+# DISABLED: conflicting source name; retain this row as research.
+# # Source row: 35
+# [c64cpm]
+# Description=Commodore 64 CP/M
+# Sidedness=ALT
+# cylinders=35
+# heads=1
+# sectors=17
+# secbase=0
+# secsize=256
+# rwgap=42
+# fmtgap=82
+# DataRate=SD
+# RecMode=GCR_C64
+# Multitrack=Y
+# SkipDeleted=Y
+# Complement=N
+
+# Source row: 36
+[pcpm320]
+Description=IBM 320k (CP/M-86 / DOSPLUS)
+Sidedness=OUTBACK
+cylinders=40
+heads=2
+sectors=8
+secbase=1
+secsize=512
+rwgap=42
+fmtgap=80
+DataRate=SD
+RecMode=MFM
+Multitrack=Y
+SkipDeleted=Y
+Complement=N

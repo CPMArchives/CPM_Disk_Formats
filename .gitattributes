@@ -1,0 +1,3 @@
+# Preserve upstream bytes/line endings and intentional historical whitespace.
+sources/** -text -whitespace
+catalogues/cpmtools/diskdefs -text -whitespace

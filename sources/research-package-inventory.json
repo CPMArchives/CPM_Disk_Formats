@@ -1,0 +1,197 @@
+{
+  "package": "User-assembled temp.zip; 20 files; source acquisition dates unknown",
+  "package_sha256": "6d937bd78d7ff8bdd6415b725304d9dd7408884688d707b9a6b535f9834aa928",
+  "review_date": "2026-12-04",
+  "files": [
+    {
+      "name": "ChangeLog",
+      "bytes": 23871,
+      "sha256": "484f48ae33b728a4160ded772a3dca0c996f2bf75446fb8e2fb81d0fd972d6f3",
+      "public_path": "sources/libdsk/1.5.22/ChangeLog",
+      "disposition": "public unchanged reference",
+      "licence": "LGPL-2.0-or-later"
+    },
+    {
+      "name": "DISKS.FDF",
+      "bytes": 51948,
+      "sha256": "adc8fe74ec0435482b574648ec476b366a1f2b826fca28a2a3f439c6d8c9573e",
+      "disposition": "private research; not committed",
+      "reason": "Proprietary original; no publication authorization"
+    },
+    {
+      "name": "cpmdisks.def",
+      "bytes": 85231,
+      "sha256": "02b59bd5eb763b3ca6c0ff45338fce3434f043000f1ca5b7973132790df2513e",
+      "disposition": "private research; not committed",
+      "reason": "Proprietary original; no publication authorization"
+    },
+    {
+      "name": "diskdefs-2.24",
+      "bytes": 42744,
+      "sha256": "7e56c1dc8ab21200258ec86603a5f0322d2862e90800f22dd7e9c3102e11a2d5",
+      "public_path": "sources/cpmtools/2.24/diskdefs",
+      "disposition": "public unchanged reference",
+      "licence": "GPL-3.0-or-later"
+    },
+    {
+      "name": "diskdefs-consolidated",
+      "bytes": 271919,
+      "sha256": "91b12159fccfe029616332928f6d6a8b8f382d4551fbef51ef38b6985478c575",
+      "disposition": "private research; not committed",
+      "reason": "Derived catalogue includes source expression/compilation; redistribution unresolved"
+    },
+    {
+      "name": "diskdefs-consolidated-formatted",
+      "bytes": 292135,
+      "sha256": "6e1697d6c178448f903031e97d0a3a808d5a401e0739dfff4751d45e0e6cccee",
+      "disposition": "private research; not committed",
+      "reason": "Derived catalogue includes source expression/compilation; redistribution unresolved"
+    },
+    {
+      "name": "diskdefs-merge-report.txt",
+      "bytes": 3155,
+      "sha256": "9e39b379a3fb94d83db1a29e90c07d22e079f5f417ac15151999c8811de1dbfd",
+      "disposition": "private research; not committed",
+      "reason": "Derived catalogue includes source expression/compilation; redistribution unresolved"
+    },
+    {
+      "name": "diskdefs-research",
+      "bytes": 215189,
+      "sha256": "defd2201142ab503407e39efff955b5d368c3924e5be387fcecc205d76702b20",
+      "disposition": "private research; not committed",
+      "reason": "Derived catalogue includes source expression/compilation; redistribution unresolved"
+    },
+    {
+      "name": "diskdefs.22disk",
+      "bytes": 414584,
+      "sha256": "566b88f6d23364f431cf5ca4100b6a7f86096bd26616ceabbb66b6c72df86f18",
+      "disposition": "private research; not committed",
+      "reason": "Derived catalogue includes source expression/compilation; redistribution unresolved"
+    },
+    {
+      "name": "diskdefs.5",
+      "bytes": 1959,
+      "sha256": "6c220594d0839be874b23c01a73fb60983d3df92a72749ca6ccdd57e579c8285",
+      "public_path": "sources/cpmtools/2.24/diskdefs.5",
+      "disposition": "public unchanged reference",
+      "licence": "GPL-3.0-or-later"
+    },
+    {
+      "name": "diskdefs.5.in",
+      "bytes": 1957,
+      "sha256": "ac2a6dbf5d6de89031c725c738dad2735335203024a65f570fb70753365e1d51",
+      "public_path": "sources/cpmtools/2.24/diskdefs.5.in",
+      "disposition": "public unchanged reference",
+      "licence": "GPL-3.0-or-later"
+    },
+    {
+      "name": "diskdefs.cpmtools",
+      "bytes": 40992,
+      "sha256": "22ec7d5f5c167dc5826de3c76a8945573690457fe9ce90ba0c46f9155e6a8471",
+      "public_path": "sources/cpmtools-diskdefs-e534e20.txt",
+      "disposition": "public unchanged reference",
+      "licence": "GPL-3.0-or-later"
+    },
+    {
+      "name": "dsksgeom.c",
+      "bytes": 22282,
+      "sha256": "65cc90dc11c2d808a4ae0825e2bf9ec0073ab018cbe6a75599afd08cb5b0afdc",
+      "public_path": "sources/libdsk/1.5.22/dsksgeom.c",
+      "disposition": "public unchanged reference",
+      "licence": "LGPL-2.0-or-later"
+    },
+    {
+      "name": "libdsk.h",
+      "bytes": 26496,
+      "sha256": "7f445f6adf2241c0d3797c996d1ea9d1c9f706dd109657c3304448b6f86551d8",
+      "public_path": "sources/libdsk/1.5.22/libdsk.h",
+      "disposition": "public unchanged reference",
+      "licence": "LGPL-2.0-or-later"
+    },
+    {
+      "name": "libdsk.txt",
+      "bytes": 122349,
+      "sha256": "7e08d0a4a6771c8f947e9c0d2a916e09a0cd46c061ac034c39ad8d05931cf450",
+      "public_path": "sources/libdsk/1.5.22/libdsk.txt",
+      "disposition": "public unchanged reference",
+      "licence": "LGPL-2.0-or-later"
+    },
+    {
+      "name": "libdskrc.5",
+      "bytes": 4318,
+      "sha256": "b845ef58c5a08f34d4006e799898ea2a3874f1585e4ddaf8d2a89d46c06519c1",
+      "public_path": "sources/libdsk/1.5.22/libdskrc.5",
+      "disposition": "public unchanged reference",
+      "licence": "LGPL-2.0-or-later"
+    },
+    {
+      "name": "libdskrc.sample",
+      "bytes": 4486,
+      "sha256": "544d0004d6b7800a50515c7fcb400e31c62f95c4d108881ecc9fdd7ada6d8165",
+      "public_path": "sources/libdsk/1.5.22/libdskrc.sample",
+      "disposition": "public unchanged reference",
+      "licence": "LGPL-2.0-or-later"
+    },
+    {
+      "name": "maslin-index.html",
+      "bytes": 538276,
+      "sha256": "611d7dd2f0caa4eae488416cb6e4e3dbe14f4c6046e130fa16dcdf6adee99947",
+      "disposition": "private research; not committed",
+      "reason": "Historical index/webpage; redistribution licence and precise capture provenance unresolved"
+    },
+    {
+      "name": "sysdiskd-1995",
+      "bytes": 33154,
+      "sha256": "d41614b4a63fe4c5657a5c860c78e6dd2be93f0e141fef2581e1eec604c7c485",
+      "disposition": "private research; not committed",
+      "reason": "Historical index/webpage; redistribution licence and precise capture provenance unresolved"
+    },
+    {
+      "name": "sysdiskd-1997",
+      "bytes": 38875,
+      "sha256": "01b74337e79ecfec34edf81241d01b173be8e6096436af0586fecf574042fa89",
+      "disposition": "private research; not committed",
+      "reason": "Historical index/webpage; redistribution licence and precise capture provenance unresolved"
+    }
+  ],
+  "verification_archives": [
+    {
+      "name": "cpmtools-2.24.tar.gz",
+      "url": "https://www.moria.de/~michael/cpmtools/files/cpmtools-2.24.tar.gz",
+      "bytes": 274155,
+      "sha256": "821c3f66cf2c913e325eef4a183065fa1e12f916e1b02cef470bb02c497ed416",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "name": "libdsk-1.5.22.tar.gz",
+      "url": "https://www.seasip.info/Unix/LibDsk/libdsk-1.5.22.tar.gz",
+      "bytes": 1338603,
+      "sha256": "810f800bcc7665f4c1b35e19aaecb35f3729b712ad1d807105059b4bdb1cf049",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "name": "22DSK144.ZIP",
+      "url": "https://files.mpoli.fi/pub/software/DOS/UTILS/DISKFILE/22DSK144.ZIP",
+      "bytes": 232230,
+      "sha256": "e7bbe57b0b48949f6a6eddaa12ab3f61c7d73078237ee48b44551de899477e12",
+      "retrieved": "2026-12-04"
+    }
+  ],
+  "private_working_files": [
+    {
+      "name": "diskdefs-consolidated-formatted",
+      "bytes": 211290,
+      "sha256": "01a6e0c4659996aafe03e43163c765aba6f02fbc6ef68656f31cf2043f7eb02f"
+    },
+    {
+      "name": "diskdefs-merge-report.txt",
+      "bytes": 29822,
+      "sha256": "1f6fc1a5398bfe5220843d4f251da2b03c49c1f6b3fdc46e170d5fb1cfb2eff5"
+    },
+    {
+      "name": "diskdefs-research",
+      "bytes": 215189,
+      "sha256": "defd2201142ab503407e39efff955b5d368c3924e5be387fcecc205d76702b20"
+    }
+  ]
+}
